@@ -20,5 +20,28 @@ h1, h2, h3 {
 .profile-pic {
     width: 190px;
     border-radius: 100%;
-    transition: box-shadow 0,3s ease;
+    transition: box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottem: 3rem;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    margin: 0.3rem;
 }
