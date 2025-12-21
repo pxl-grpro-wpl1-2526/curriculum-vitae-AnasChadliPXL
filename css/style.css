@@ -45,3 +45,61 @@ section {
     border-radius: 20px;
     margin: 0.3rem;
 }
+
+.talen-tabel {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.talen-tabel th,
+.talen-tabel td {
+    padding: 0.8rem;
+}
+
+.talen-tabel tr:nth-child(even) {
+    background-color: #e5e7eb;
+}
+
+.talen-mobile {
+    display: none;
+}
+
+.job {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background-color: #1f2a44;
+    color: white;
+}
+
+footer a {
+    color: #3b82f6;
+}
+
+@media (max-width: 100px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .talen-tabel {
+        display: none;
+    }
+
+    .talen-mobile {
+        display: block;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+}
+
